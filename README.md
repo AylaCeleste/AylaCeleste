@@ -1,4 +1,4 @@
-### Hii! <img height="20px" width="30px" src="https://custom-doodle.com/wp-content/uploads/doodle/hello-kitty-emotions-face/hello-kitty-emotions-face-doodle.gif"/> I'm Aly
+### Hi! I'm Ayla Celeste, a software architect based in Brazil, São Paulo.
 ##
 
  - 🧸 Working on new projects <br>
@@ -12,8 +12,8 @@
 const aly = {
     "flag": "🏳️‍⚧️",
     "pronouns": "she/her",
-    "workingWith": ["TypeScript", "dotnet", "Python", "Java", "AWS"],
-    "role": "full-cycle engineer"
+    "workingWith": ["TypeScript", "Angular", "React", "ThreeJS", "dotnet", "Java", "Kotlin", "AWS", "AI & ML Engineering"],
+    "role": "software architect"
 }
 
 ``` 
