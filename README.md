@@ -1,4 +1,4 @@
-# Hi, I’m Ayla Celeste 👋
+# Hi, I’m Ayla Celeste ☺️
 
 **Senior Full Stack Software Engineer · Distributed Systems · Applied AI**  
 São Paulo, Brazil (UTC−3) · English & Portuguese · [Let’s talk on LinkedIn](https://www.linkedin.com/in/aylacelesteviana/)
@@ -21,7 +21,5 @@ I like to sit down with the people doing the work, find out where it gets diffic
 | Applied AI | RAG, pgvector, LangGraph, MCP, Amazon Bedrock, LLM evaluation |
 
 ## Explore my work
-
-[**ComunicaIA**](https://github.com/AylaCeleste/comunicaia-assistente-corporativo) is an academic project that uses Make AI Agents and Claude to draft workplace communications with a required human review step. My client and employer code stays private.
 
 I’m open to remote engineering roles and independent projects. If you’re modernizing a platform or exploring where AI could help your team, [send me a message](https://www.linkedin.com/in/aylacelesteviana/). I’d love to hear what you’re working on.
